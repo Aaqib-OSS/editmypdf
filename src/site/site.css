@@ -812,6 +812,43 @@ a.tool-cell:hover span {
   color: var(--good);
 }
 
+/* The Product Hunt badge under the trust pills. Product Hunt draws it in a light and a dark
+   version; the page carries both and shows the one that matches the site's appearance. */
+.hero-badge {
+  margin: var(--sp-6) 0 0;
+  line-height: 0;
+}
+
+.hero-badge a {
+  display: inline-block;
+  border-radius: 10px;
+  transition: opacity var(--duration) var(--ease-out);
+}
+
+.hero-badge a:hover {
+  opacity: 0.85;
+}
+
+.hero-badge a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.hero-badge img {
+  display: block;
+  width: 250px;
+  height: 54px;
+}
+
+.hero-badge .hero-badge-dark,
+:root[data-appearance="dark"] .hero-badge .hero-badge-light {
+  display: none;
+}
+
+:root[data-appearance="dark"] .hero-badge .hero-badge-dark {
+  display: block;
+}
+
 .hero-window {
   position: relative;
   z-index: 1;

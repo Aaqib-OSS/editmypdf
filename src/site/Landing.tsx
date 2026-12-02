@@ -181,6 +181,14 @@ function Showcase({
   );
 }
 
+// Product Hunt's "featured" badge, in the drawing that matches the site's appearance. Both are in
+// the page; the stylesheet shows one.
+const PRODUCT_HUNT_BADGE_ALT = `${PRODUCT.name} - Edit text in a PDF online: free PDF text editor | Product Hunt`;
+
+function productHuntBadge(theme: "light" | "dark"): string {
+  return `https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=${PRODUCT.productHunt.postId}&theme=${theme}`;
+}
+
 export function Landing() {
   const questions = FAQ.slice(0, 4);
   useMeta({
@@ -265,6 +273,24 @@ export function Landing() {
               </a>
             </li>
           </ul>
+          <p className="hero-badge">
+            <a href={PRODUCT.productHunt.url} rel="noopener noreferrer" target="_blank">
+              <img
+                className="hero-badge-light"
+                alt={PRODUCT_HUNT_BADGE_ALT}
+                width="250"
+                height="54"
+                src={productHuntBadge("light")}
+              />
+              <img
+                className="hero-badge-dark"
+                alt={PRODUCT_HUNT_BADGE_ALT}
+                width="250"
+                height="54"
+                src={productHuntBadge("dark")}
+              />
+            </a>
+          </p>
         </div>
         <div className="container hero-window">
           <EditorWindow />
