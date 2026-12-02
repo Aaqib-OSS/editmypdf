@@ -11,6 +11,12 @@ export const PRODUCT = {
   repository: "https://github.com/vr-patel/editmypdf",
   issues: "https://github.com/vr-patel/editmypdf/issues",
   licenseUrl: "https://github.com/vr-patel/editmypdf/blob/main/LICENSE",
+  // The Product Hunt launch (December 2026). The landing page's hero shows its badge, which Product
+  // Hunt draws live from the post id with the current vote count.
+  productHunt: {
+    url: "https://www.producthunt.com/products/edit-my-pdf?embed=true&utm_source=badge-featured&utm_medium=badge&utm_campaign=badge-edit-my-pdf",
+    postId: "1340877",
+  },
   // Who made it, and where to reach them. The footer shows these.
   author: {
     name: "VR Patel",
